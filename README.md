@@ -1,7 +1,6 @@
 # synthetic-data
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-synthetic-data)](https://pypi.org/project/trysac-synthetic-data/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-synthetic-data)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u075-synthetic-data/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u075-synthetic-data/actions/workflows/ci.yml)
 
 Seeded synthetic tabular data from a declarative schema: ten column types, uniqueness, nullability, foreign keys across tables and CSV or JSONL export
@@ -19,10 +18,12 @@ statistical model of any real dataset, and it is capped at one million rows per 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-synthetic-data
+pip install "git+https://github.com/Trysac/u075-synthetic-data"
 # or
-uv add trysac-synthetic-data
+uv add "git+https://github.com/Trysac/u075-synthetic-data"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
